@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>التحميل والإصدارات | T-Hub v3.0.0</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-box">T</div>
+        <span>T-HUB LAUNCHER</span>
+        <span class="ver mono">v3.0.0</span>
+      </a>
+      <button class="menu-btn" id="menuBtn">القائمة ☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">الرئيسية</a>
+        <a href="features.html">المميزات والتقنيات</a>
+        <a href="download.html" class="active">التحميل والإصدارات</a>
+        <a href="legal.html">الخصوصية والترخيص</a>
+        <a href="https://github.com/xomarxxxd8/T-Hub/releases" target="_blank" class="nav-cta">GitHub Releases</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>تحميل T-Hub Ultra Game Launcher v3.0.0</h2>
+          <p>اختر النسخة المناسبة لجهازك — جميع الروابط مباشرة من مستودع GitHub الرسمي.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="sharp-box corner-ticks feature-card">
+            <span class="feature-num mono">RECOMMENDED // INSTALLER</span>
+            <h3>نسخة التثبيت الكاملة (Setup EXE)</h3>
+            <p style="margin-bottom: 18px;">معالج تثبيت رسمي ينشئ اختصارات سطح المكتب وقائمة ابدأ ويحافظ على بيانات مكتبتك عند التحديث من أي إصدار سابق.</p>
+            <div class="mono" style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 18px;">
+              FILE: T-Hub-Setup-v3.0.0.exe | OS: Windows 10/11 (64-bit)
+            </div>
+            <a href="https://github.com/xomarxxxd8/T-Hub/releases/download/v2.0.0/T-Hub-Setup-v3.0.0.exe" class="btn btn-primary" style="width: 100%;">
+              تحميل معالج التثبيت (v3.0.0)
+            </a>
+          </div>
+
+          <div class="sharp-box corner-ticks feature-card">
+            <span class="feature-num mono">ZERO-INSTALL // PORTABLE</span>
+            <h3>النسخة المحمولة (Portable EXE)</h3>
+            <p style="margin-bottom: 18px;">تعمل مباشرة بضغطة واحدة بدون الحاجة للتثبيت في النظام، مثالية للتشغيل السريع أو النقل على وحدات التخزين الخارجية.</p>
+            <div class="mono" style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 18px;">
+              FILE: T-Hub-v3.0.0.exe | OS: Windows 10/11 (64-bit)
+            </div>
+            <a href="https://github.com/xomarxxxd8/T-Hub/releases/download/v1.0.0/T-Hub-Setup-v1.0.0.exe" class="btn btn-secondary" style="width: 100%;">
+              تحميل النسخة المحمولة (v3.0.0)
+            </a>
+          </div>
+        </div>
+
+        <div class="sharp-box feature-card" style="margin-top: 24px;">
+          <span class="feature-num mono">POWERSHELL // QUICK INSTALL</span>
+          <h3>التثبيت السريع عبر PowerShell</h3>
+          <p>يمكنك تحميل وتشغيل معالج التثبيت مباشرة عبر موجه أوامر ويندوز باستخدام الأمر التالي:</p>
+          <div class="cmd-box">
+            <code id="psCmd">irm https://github.com/xomarxxxd8/T-Hub/releases/download/v3.0.0/T-Hub-Setup-v3.0.0.exe -OutFile "$env:TEMP\THub-Setup-v3.0.0.exe"; Start-Process "$env:TEMP\THub-Setup-v3.0.0.exe"</code>
+            <button class="copy-btn" data-target="psCmd">نسخ الأمر</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>سجل الإصدارات (Changelog)</h2>
+          <p>تطور مراحل بناء وتحديث T-Hub Game Launcher.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="sharp-box feature-card">
+            <span class="feature-num mono">v3.0.0 // CURRENT</span>
+            <h3>التحديث الرئيسي الثالث</h3>
+            <p>إضافة مستطيل مراقبة الجهاز داخل اللعبة (HUD)، نظام التحديثات الحية OTA، مثبت المودات بنقطة التراجع، البروفايلات، آلة الزمن للتخزينات، والتحكم عبر الهاتف.</p>
+          </div>
+          <div class="sharp-box feature-card">
+            <span class="feature-num mono">v2.0.0 // ARCHIVE</span>
+            <h3>تحسين المحرك والواجهة</h3>
+            <p>تطوير سرعة الفحص التلقائي للأقراص، تحسين جلب الأغلفة والبانرات، وتعزيز استقرار وضع أقصى طاقة.</p>
+          </div>
+          <div class="sharp-box feature-card">
+            <span class="feature-num mono">v1.0.0 // INITIAL</span>
+            <h3>الإطلاق الأول</h3>
+            <p>بناء الواجهة الزجاجية بـ 12 ثيم، عداد وقت اللعب بالثواني ولوحة الصدارة، ونظام التخزين المحلي JSON.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong class="mono">T-HUB ULTRA GAME LAUNCHER v3.0.0</strong>
+        <p style="color: var(--text-muted); font-size: 0.85rem;">تطوير Omar Emad — جميع الحقوق محفوظة © 2026</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="features.html">المميزات</a>
+        <a href="legal.html">الخصوصية</a>
+        <a href="https://github.com/xomarxxxd8/T-Hub" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
