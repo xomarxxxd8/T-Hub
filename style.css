@@ -16,6 +16,14 @@
   --success-sharp: #3fb97c;
 }
 
+.brand-img {
+  width: 36px;
+  height: 36px;
+  object-fit: cover;
+  border: 1px solid var(--accent-steel);
+  display: block;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
